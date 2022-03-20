@@ -11,4 +11,4 @@ Here is my documentation
 ![This is the product vs service page](https://github.com/bkmajithia/Userassistance-Bhavin/blob/main/Product%20and%20Service.jpg)
 
 
-[bhavin@edsanta.com](Mail to Bhavin)
+[bhavin@edsanta.com](mailto:bhavin@edsanta.com)
