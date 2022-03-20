@@ -1,4 +1,8 @@
 # Title of the document
-## Sub title
+## Subtitle
 
-Here is my docuemntation
+Here is my documentation
+
+.
+| col 1 | col 2 | col 3|
+--- | --- | --- 
